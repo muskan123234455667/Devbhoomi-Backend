@@ -1,0 +1,119 @@
+[INFO] Scanning for projects...
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for net.codejava:Devbhoomi-Hp:jar:0.0.1-SNAPSHOT
+[WARNING] 'dependencies.dependency.(groupId:artifactId:type:classifier)' must be unique: org.springframework.boot:spring-boot-starter-validation:jar -> duplicate declaration of version (?) @ line 70, column 21
+[WARNING] 
+[WARNING] It is highly recommended to fix these problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[INFO] 
+[INFO] ---------------------< net.codejava:Devbhoomi-Hp >----------------------
+[INFO] Building Devbhoomi-Hp 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.5.1:run (default-cli) > test-compile @ Devbhoomi-Hp >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ Devbhoomi-Hp ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.0:compile (default-compile) @ Devbhoomi-Hp ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 94 source files with javac [debug parameters release 21] to target\classes
+[INFO] /C:/Users/muska/Downloads/DevbhoomiHp_Backend_WithVendor/DevbhoomiHp_withVendor/src/main/java/net/codejava/config/WebSecurityConfiguration.java: C:\Users\muska\Downloads\DevbhoomiHp_Backend_WithVendor\DevbhoomiHp_withVendor\src\main\java\net\codejava\config\WebSecurityConfiguration.java uses or overrides a deprecated API.
+[INFO] /C:/Users/muska/Downloads/DevbhoomiHp_Backend_WithVendor/DevbhoomiHp_withVendor/src/main/java/net/codejava/config/WebSecurityConfiguration.java: Recompile with -Xlint:deprecation for details.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ Devbhoomi-Hp ---
+[INFO] skip non existing resourceDirectory C:\Users\muska\Downloads\DevbhoomiHp_Backend_WithVendor\DevbhoomiHp_withVendor\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.0:testCompile (default-testCompile) @ Devbhoomi-Hp ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 21] to target\test-classes
+[INFO] 
+[INFO] <<< spring-boot:3.5.1:run (default-cli) < test-compile @ Devbhoomi-Hp <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.5.1:run (default-cli) @ Devbhoomi-Hp ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.1)
+
+2026-05-11T09:54:05.646+05:30  INFO 31376 --- [DevbhoomiHp] [           main] net.codejava.DevbhoomiHpApplication      : Starting DevbhoomiHpApplication using Java 25.0.1 with PID 31376 (C:\Users\muska\Downloads\DevbhoomiHp_Backend_WithVendor\DevbhoomiHp_withVendor\target\classes started by muska in C:\Users\muska\Downloads\DevbhoomiHp_Backend_WithVendor\DevbhoomiHp_withVendor)
+2026-05-11T09:54:05.652+05:30  INFO 31376 --- [DevbhoomiHp] [           main] net.codejava.DevbhoomiHpApplication      : No active profile set, falling back to 1 default profile: "default"
+2026-05-11T09:54:08.918+05:30  INFO 31376 --- [DevbhoomiHp] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-11T09:54:09.490+05:30  INFO 31376 --- [DevbhoomiHp] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 520 ms. Found 10 JPA repository interfaces.
+2026-05-11T09:54:13.716+05:30  INFO 31376 --- [DevbhoomiHp] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-05-11T09:54:13.828+05:30  INFO 31376 --- [DevbhoomiHp] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-11T09:54:13.831+05:30  INFO 31376 --- [DevbhoomiHp] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+2026-05-11T09:54:14.168+05:30  INFO 31376 --- [DevbhoomiHp] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-11T09:54:14.172+05:30  INFO 31376 --- [DevbhoomiHp] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 8321 ms
+2026-05-11T09:54:14.985+05:30  INFO 31376 --- [DevbhoomiHp] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-11T09:54:15.291+05:30  INFO 31376 --- [DevbhoomiHp] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.18.Final
+2026-05-11T09:54:15.497+05:30  INFO 31376 --- [DevbhoomiHp] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-11T09:54:17.163+05:30  INFO 31376 --- [DevbhoomiHp] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-11T09:54:17.307+05:30  INFO 31376 --- [DevbhoomiHp] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-11T09:54:19.455+05:30  INFO 31376 --- [DevbhoomiHp] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@48b3b1b8
+2026-05-11T09:54:19.464+05:30  INFO 31376 --- [DevbhoomiHp] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-11T09:54:19.876+05:30  INFO 31376 --- [DevbhoomiHp] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.44
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-11T09:54:24.146+05:30  INFO 31376 --- [DevbhoomiHp] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: alter table vendors modify column status enum ('APPROVED','PENDING','REJECTED','SUSPENDED') not null
+2026-05-11T09:54:24.985+05:30  INFO 31376 --- [DevbhoomiHp] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-11T09:54:27.881+05:30  INFO 31376 --- [DevbhoomiHp] [           main] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-05-11T09:54:27.884+05:30  WARN 31376 --- [DevbhoomiHp] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+Hibernate: select u1_0.id,u1_0.email,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.role=?
+2026-05-11T09:54:29.033+05:30  WARN 31376 --- [DevbhoomiHp] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-11T09:54:31.970+05:30  INFO 31376 --- [DevbhoomiHp] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-05-11T09:54:32.004+05:30  INFO 31376 --- [DevbhoomiHp] [           main] net.codejava.DevbhoomiHpApplication      : Started DevbhoomiHpApplication in 27.636 seconds (process running for 28.299)
+Hibernate: select u1_0.id from users u1_0 where u1_0.email=? limit ?
+Hibernate: select u1_0.id,u1_0.email,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.email=? limit ?
+Hibernate: select u1_0.id,u1_0.email,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: update users set email=?,password=?,role=?,username=? where id=?
+Admin password reset to Admin@123
+2026-05-11T09:55:12.729+05:30  INFO 31376 --- [DevbhoomiHp] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-11T09:55:12.730+05:30  INFO 31376 --- [DevbhoomiHp] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-11T09:55:12.735+05:30  INFO 31376 --- [DevbhoomiHp] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+JWT Filter - Path: /api/admin/products
+JWT Filter - Auth Header: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbkB0ZXN0LmNvbSIsImlhdCI6MTc3ODQ3MTE2MiwiZXhwIjoxNzc4NDcyOTYyfQ.xIoMxxvMLZcQXKvBNmm4B3PabxGO2jYUpWYFK2UQXW4
+JWT Filter - Token: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbkB0ZXN0LmNvbSIsImlhdCI6MTc3ODQ3MTE2MiwiZXhwIjoxNzc4NDcyOTYyfQ.xIoMxxvMLZcQXKvBNmm4B3PabxGO2jYUpWYFK2UQXW4
+JWT Filter - Token extraction failed: JWT expired at 2026-05-11T04:16:02Z. Current time: 2026-05-11T04:25:13Z, a difference of 551148 milliseconds.  Allowed clock skew: 0 milliseconds.
+JWT Filter - Path: /api/admin/products
+JWT Filter - Auth Header: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbkB0ZXN0LmNvbSIsImlhdCI6MTc3ODQ3MTE2MiwiZXhwIjoxNzc4NDcyOTYyfQ.xIoMxxvMLZcQXKvBNmm4B3PabxGO2jYUpWYFK2UQXW4
+JWT Filter - Token: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbkB0ZXN0LmNvbSIsImlhdCI6MTc3ODQ3MTE2MiwiZXhwIjoxNzc4NDcyOTYyfQ.xIoMxxvMLZcQXKvBNmm4B3PabxGO2jYUpWYFK2UQXW4
+JWT Filter - Token extraction failed: JWT expired at 2026-05-11T04:16:02Z. Current time: 2026-05-11T04:25:37Z, a difference of 575336 milliseconds.  Allowed clock skew: 0 milliseconds.
+JWT Filter - Path: /api/admin/products
+JWT Filter - Auth Header: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbkB0ZXN0LmNvbSIsImlhdCI6MTc3ODQ3MTE2MiwiZXhwIjoxNzc4NDcyOTYyfQ.xIoMxxvMLZcQXKvBNmm4B3PabxGO2jYUpWYFK2UQXW4
+JWT Filter - Token: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbkB0ZXN0LmNvbSIsImlhdCI6MTc3ODQ3MTE2MiwiZXhwIjoxNzc4NDcyOTYyfQ.xIoMxxvMLZcQXKvBNmm4B3PabxGO2jYUpWYFK2UQXW4
+JWT Filter - Token extraction failed: JWT expired at 2026-05-11T04:16:02Z. Current time: 2026-05-11T04:25:39Z, a difference of 577808 milliseconds.  Allowed clock skew: 0 milliseconds.
+JWT Filter - Path: /api/admin/products
+JWT Filter - Auth Header: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbkB0ZXN0LmNvbSIsImlhdCI6MTc3ODQ3MTE2MiwiZXhwIjoxNzc4NDcyOTYyfQ.xIoMxxvMLZcQXKvBNmm4B3PabxGO2jYUpWYFK2UQXW4
+JWT Filter - Token: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbkB0ZXN0LmNvbSIsImlhdCI6MTc3ODQ3MTE2MiwiZXhwIjoxNzc4NDcyOTYyfQ.xIoMxxvMLZcQXKvBNmm4B3PabxGO2jYUpWYFK2UQXW4
+JWT Filter - Token extraction failed: JWT expired at 2026-05-11T04:16:02Z. Current time: 2026-05-11T04:25:41Z, a difference of 579048 milliseconds.  Allowed clock skew: 0 milliseconds.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  03:10 min
+[INFO] Finished at: 2026-05-11T09:56:34+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.5.1:run (default-cli) on project Devbhoomi-Hp: Process terminated with exit code: -1 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
